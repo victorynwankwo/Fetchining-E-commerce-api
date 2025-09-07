@@ -33,10 +33,10 @@ export const Headerleft = styled.div`
 
   .subtext {
     color: #404040;
-    font-size: 27px;
+    font-size: 35px;
   }
 
-  /* Tablet */
+
   @media (max-width: 1024px) and (min-width: 600px) {
     width: 30%;
     .text {
